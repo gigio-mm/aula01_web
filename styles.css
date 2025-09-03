@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #F5F5F5;
+}
+
+h1 {
+    color: #800020;
+}
+
+h2 {
+    color: #2F2E2E;
+    /* Conflito de Estilo 1: Internal vs External para h2 */
+    /* A cor definida no CSS interno terá prioridade sobre esta cor definida aqui. */
+}
+
+/* Pseudo-classe para links visitados */
+a:visited {
+    color: #A0522D;
+}
+
+/* Pseudo-elemento para a primeira letra de um parágrafo */
+p::first-letter {
+    font-size: 2rem;
+    color: #800020;
+}
+
+/* Conflito de Estilo 2: Internal vs External para p */
+/* A cor definida no CSS interno terá prioridade sobre esta cor definida aqui. */
+p {
+    color: #B04050;
+}
+
+
+/* Combinadores de Seletores */
+
+/* Descendente */
+nav li a {
+    font-weight: bold;
+    color: #B04050;
+}
+
+.secao p {
+    line-height: 1.8;
+    color: #2F2E2E;
+}
+
+/* Filho Direto */
+header > h1 {
+    text-transform: uppercase;
+    color: #F5F5F5; 
+}
+
+ul > li {
+    list-style-type: none;
+    color: #B04050;
+}
+
+/* Adjacente */
+h2 + img {
+    margin-top: 15px;
+    border: 2px solid #A0522D;
+}
+
+section + section {
+    border-top: 2px dashed #A0522D;
+}
+
+/* Irmão Geral */
+h1 ~ p {
+    font-style: italic;
+    color: #2F2E2E;
+}
+
+.secao ~ .secao {
+    background-color: #F5F5F5; 
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    justify-content: center;
+    background-color: #E0D8C0;
+    padding: 10px 0;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    display: block;
+    color: #F5F5F5; 
+    text-decoration: none;
+    padding: 5px 0;
+    font-size: 0.9em;
+}
+
+nav a:hover {
+    color: #B04050;
+}
+
+img {
+    max-width: 70%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+aside img {
+    max-width: 30%;
+}
+
+footer p::first-letter {
+    color: white;
+}
