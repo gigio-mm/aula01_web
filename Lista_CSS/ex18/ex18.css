@@ -1,0 +1,14 @@
+.container-responsivo {
+    display: flex;
+}
+.coluna {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid grey;
+}
+
+@media (max-width: 600px) {
+    .container-responsivo {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,13 @@
+.container {
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    text-align: center;
+    line-height: 100px;
+}
