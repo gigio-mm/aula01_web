@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário com Mais Opções</title>
+</head>
+<body>
+    <h2>Formulário de Preferências</h2>
+    <form action="#" method="post">
+        <div>
+            <label for="cor">Escolha uma cor:</label><br>
+            <select id="cor" name="cor">
+                <option value="vermelho">Vermelho</option>
+                <option value="verde">Verde</option>
+                <option value="azul">Azul</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <p>Aceita os termos?</p>
+            <input type="radio" id="sim" name="termos" value="sim">
+            <label for="sim">Sim</label><br>
+            <input type="radio" id="nao" name="termos" value="nao">
+            <label for="nao">Não</label>
+        </div>
+        <br>
+        <div>
+            <button type="submit">Enviar</button>
+        </div>
+    </form>
+</body>
+</html>
