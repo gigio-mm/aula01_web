@@ -5,135 +5,83 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arquitetura de Projetos</title>
     <link rel="stylesheet" href="styles.css">
-    <style>
-        header{
-            background-color: #800020;
-            padding: 32px;
-            margin: 0;
-            color: #F5F5F5;
-        }
-        nav ul li a {
-            color: #B04050;
-            text-decoration: none;
-        }
-        h2 {
-            color: #B04050;
-        }
-        /* Conflito de Estilo 1: Internal vs External para h2 */
-        /* A cor definida no CSS interno terá prioridade sobre a cor definida no CSS externo para h2. */
-        .secao {
-            padding: 20px;
-            margin-bottom: 20px;
-            border: 1px solid #A0522D;
-        }
-        footer {
-            text-align: center;
-            background-color: #800020;
-            padding: 10px;
-            color: #F5F5F5;
-        }
-        img[alt] {
-            border: 2px solid #A0522D;
-        }
-        a:hover {
-            color: #B04050;
-        }
-        p {
-            color: #2F2E2E;
-        }
-        /* Conflito de Estilo 2: Internal vs External para p */
-        /* A cor definida no CSS interno (#2F2E2E) terá prioridade sobre a cor definida no CSS externo para p. */
-        p::first-line {
-            color: #B04050;
-        }
-    </style>
 </head>
-<body>
+<body id="top">
     <header>
-        <h1 style="text-align: center;">Introdução a Arquitetura de projetos</h1>
+        <h1>Introdução a Arquitetura de projetos</h1>
     </header>
+
     <nav>
         <ul>
-            <li>
-                <a href="#introduction">Introdução</a>
-            </li>
-            <li>
-                <a href="#principles">Princípios</a>
-            </li>
-            <li>
-                <a href="#architecturePatterns">Padrões de Arquitetura</a>
-            </li>
-            <li>
-                <a href="#designPatterns">Padrões de projetos (Design Patterns)</a>
-            </li>
-            <li>
-                <a href="#toolsAndModeling">Ferramentas e modelagem</a>
-            </li>
-            <li>
-                <a href="#technologiesAndTendencies">Tecnologias e tendências</a>
-            </li>
-            <li>
-                <a href="#goodPracticesAndGovernance">Boas práticas e governanças</a>
-            </li>
-            <li>
-                <a href="#extraFeatures">Recursos extras</a>
-            </li>
+            <li><a href="#introduction">Introdução</a></li>
+            <li><a href="#principles">Princípios</a></li>
+            <li><a href="#architecturePatterns">Padrões</a></li>
+            <li><a href="#designPatterns">Design</a></li>
+            <li><a href="#toolsAndModeling">Ferramentas</a></li>
+            <li><a href="#technologiesAndTendencies">Tecnologias</a></li>
         </ul>
     </nav>
 
-    <section id="introduction" class="secao">
-        <h2>Introdução</h2>
-        <img src="https://www.flowup.me/blog/wp-content/uploads/2024/04/IMAGENS-BLOG-3.webp" alt="Projetos design">
-        <p style="color: #2F2E2E; font-size: 18px;">A arquitetura de projetos em computação é o alicerce sobre o qual todo sistema é construído. Ela define como os componentes de software se organizam, se comunicam e evoluem ao longo do tempo. <br> Diferente do design de software, que lida com soluções mais pontuais, a arquitetura se preocupa com a visão macro do sistema, garantindo robustez, escalabilidade e clareza de responsabilidades. <br> Entender sua importância é fundamental para qualquer projeto de médio ou grande porte.</p>
-        <!-- Conflito de Estilo 3: Inline vs Internal/External -->
-        <!-- A cor e o tamanho da fonte definidos inline terão prioridade sobre quaisquer estilos conflitantes definidos nas folhas de estilo interna ou externa para este parágrafo. -->
-    </section>
+    <main>
+        <section id="introduction" class="secao">
+            <h2>Introdução</h2>
+            <img src="https://www.flowup.me/blog/wp-content/uploads/2024/04/IMAGENS-BLOG-3.webp" alt="Projetos design">
+            <p>A arquitetura de projetos define como os componentes se organizam. Diferente do design, que lida com soluções pontuais, a arquitetura se preocupa com a visão macro do sistema, garantindo <strong>robustez</strong>, <strong>escalabilidade</strong> e clareza de responsabilidades. Entender sua importância é fundamental.</p>
+        </section>
 
-    <section id="principles" class="secao">
-        <h2>Princípios</h2>
-        <img src="https://media.licdn.com/dms/image/v2/D4D12AQE92CASaOrc5w/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1695417740863?e=2147483647&v=beta&t=u8oz0VlbEyYvKycECu7TK8BRjGkgTvtulRoukhneK9c" alt="principios">
-        <p>Uma boa arquitetura nasce de princípios sólidos. Conceitos como coesão (manter responsabilidades bem definidas dentro de um módulo) e baixo acoplamento (reduzir dependências entre componentes) são cruciais. <br> O uso de princípios como o SOLID ajuda a criar projetos mais flexíveis e fáceis de manter. <br> Esses fundamentos garantem que o software não apenas funcione, mas possa evoluir de maneira sustentável diante de novas demandas.</p>
-    </section>
-    
-    <section id="architecturePatterns" class="secao">
-        <h2>Padrões de Arquitetura</h2>
-        <img src="https://softdesign.com.br/wp-content/uploads/2020/06/tipos-de-arquitetura-de-software.webp" alt="Padrões de arquitetura">
-        <p>Os padrões de arquitetura oferecem modelos consagrados para estruturar sistemas de forma eficiente. A arquitetura em camadas, por exemplo, organiza responsabilidades de forma hierárquica, enquanto<br> a arquitetura hexagonal privilegia a independência entre regras de negócio e infraestrutura.<br> Já a Clean Architecture, proposta por Robert C. Martin, busca a separação máxima de interesses para facilitar testes e manutenções.<br> Outros paradigmas como microserviços ou arquiteturas orientadas a eventos também ganham espaço, cada um com seus prós e contras dependendo do contexto.</p>
-    </section>
+        <section id="principles" class="secao">
+            <h2>Princípios</h2>
+            <img src="https://media.licdn.com/dms/image/v2/D4D12AQE92CASaOrc5w/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1695417740863?e=2147483647&v=beta&t=u8oz0VlbEyYvKycECu7TK8BRjGkgTvtulRoukhneK9c" alt="principios">
+            <p>Uma boa arquitetura nasce de princípios sólidos como coesão e baixo acoplamento. O uso de princípios como o SOLID ajuda a criar projetos mais flexíveis e fáceis de manter. </p>
+            <div class="box-model-demo">
+                <div class="box-demo padding-box">Padding</div>
+                <div class="box-demo border-box">Border</div>
+                <div class="box-demo margin-box">Margin</div>
+            </div>
+        </section>
+        
+        <section id="architecturePatterns" class="secao">
+            <h2>Padrões de Arquitetura <span class="badge">Destaque</span></h2>
+            <img src="https://hermes.dio.me/articles/cover/8aa1542e-b00e-471e-ac93-f0e39f0e0beb.png" alt="Padrões de arquitetura">
+            <p>Padrões oferecem modelos consagrados para estruturar sistemas. A arquitetura em camadas organiza responsabilidades de forma hierárquica, enquanto a hexagonal privilegia a independência. A Clean Architecture busca a separação máxima de interesses.</p>
+        </section>
 
-    <section id="designPatterns" class="secao">
-        <h2>Padrões de projeto (Design Patterns)</h2>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGOWhNd0jah_opuBglYpu2Px-gqJ9vI6gwGQ&s" alt="Padrões de design">
-        <p>Enquanto os padrões de arquitetura tratam da visão macro, os Design Patterns oferecem soluções recorrentes para problemas de implementação.<br> Eles são divididos em categorias: os criacionais (como Factory e Builder) auxiliam na criação controlada de objetos; os estruturais (como Adapter e Facade)<br> ajudam a organizar relações entre classes e interfaces; já os comportamentais (como Observer e Strategy) tratam da interação entre objetos em tempo de execução.<br> Incorporar esses padrões traz consistência e previsibilidade ao código.</p>
-    </section>
+        <section id="designPatterns" class="secao">
+            <h2>Padrões de projeto (Design Patterns)</h2>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGOWhNd0jah_opuBglYpu2Px-gqJ9vI6gwGQ&s" alt="Padrões de design">
+            <p>Enquanto a arquitetura trata da visão macro, os Design Patterns oferecem soluções para problemas de implementação. Dividem-se em criacionais (Factory), estruturais (Adapter) e comportamentais (Strategy).</p>
+        </section>
 
-    <section id="toolsAndModeling" class="secao">
-        <h2>Ferramentas e modelagem</h2>
-        <img src="https://images.ctfassets.net/w6r2i5d8q73s/mVi8eGPv0vXqCkUp8WwNu/7638fe58a896abd4f66e7d6597bfab40/uml_class_diagram_product_image_EN_big_3_2.png?fm=webp&q=75" alt="modelagem">
-        <p>Modelar a arquitetura é essencial para visualizar e comunicar ideias entre equipes. Diagramas UML ainda são muito usados, especialmente os de classes, sequência e casos de uso.<br> O C4 Model surge como alternativa moderna, oferecendo uma forma hierárquica e simples de documentar desde a visão geral até os detalhes de componentes.<br>Ferramentas como Draw.io, PlantUML, Lucidchart ou Mermaid facilitam a criação e atualização desses diagramas, tornando a comunicação arquitetural mais clara.</p>
-    </section>
+        <section id="toolsAndModeling" class="secao">
+            <h2>Ferramentas e modelagem</h2>
+            <img src="https://images.ctfassets.net/w6r2i5d8q73s/mVi8eGPv0vXqCkUp8WwNu/7638fe58a896abd4f66e7d6597bfab40/uml_class_diagram_product_image_EN_big_3_2.png?fm=webp&q=75" alt="modelagem">
+            <p>Modelar a arquitetura é essencial para visualizar e comunicar ideias. Ferramentas como Draw.io, PlantUML e Lucidchart facilitam a criação de diagramas.</p>
+            <div class="tools-gallery">
+                <div class="tool-item">Draw.io</div>
+                <div class="tool-item">PlantUML</div>
+                <div class="tool-item">Lucidchart</div>
+            </div>
+        </section>
 
-    <section id="technologiesAndTendencies" class="secao">
-        <h2>Tecnologias e tendências</h2>
-        <img src="https://cdn-wcsm.alura.com.br/2025/04/imagem8-30.jpg" alt="technologies">
-        <p>A evolução tecnológica impacta diretamente a arquitetura de sistemas. Hoje, conceitos como cloud-native e serverless permitem criar soluções mais elásticas e econômicas.<br> O uso de contêineres e orquestradores, como Docker e Kubernetes, tornou-se padrão em arquiteturas distribuídas. Além disso, tendências como edge computing estão ampliando os horizontes,<br> levando o processamento para mais perto do usuário, reduzindo latência e melhorando a experiência.</p>
-    </section>
-    
-    <section id="goodPracticesAndGovernance" class="secao">
-        <h2>Boas práticas e governanças</h2>
-        <p>Uma arquitetura eficiente precisa estar acompanhada de boas práticas de governança. Documentação clara, políticas de versionamento e padronização de processos<br> facilitam a vida de desenvolvedores e equipes de manutenção. Integrar práticas de DevOps, automação de testes e integração contínua fortalece a confiabilidade do sistema.<br> Outro ponto essencial é a segurança: arquiteturas modernas já nascem com princípios como security by design e modelos como Zero Trust para mitigar riscos desde o início.</p>
-    </section>
+        <section id="technologiesAndTendencies" class="secao">
+            <h2>Tecnologias e tendências</h2>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSscr4Nfid4bYxU8cUAlwpcvGLX6LgilTOOng&s" alt="technologies">
+            <p>A evolução tecnológica impacta a arquitetura. Conceitos como cloud-native e serverless permitem criar soluções mais elásticas. Docker e Kubernetes tornaram-se padrão em arquiteturas distribuídas.</p>
+        </section>
+    </main>
 
     <aside id="extraFeatures" class="secao">
         <h2>Recursos extras</h2>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbu3rZtfsdqdUXaE2mp7tx0RHqd9qCRPDu5w&shttps://a-static.mlcdn.com.br/1500x1500/livro-arquitetura-limpa/magazineluiza/227777800/0d31b00d4c7317592311b761406c17b9.jpg" alt="Livro arquitetura limpa">
-        <p>Para quem deseja se aprofundar, há uma vasta quantidade de referências de qualidade. Livros como Clean Architecture (Robert C. Martin) e Domain-Driven Design (Eric Evans) são verdadeiros guias.<br> Blogs técnicos de empresas como ThoughtWorks, Martin Fowler e InfoQ também são fontes de tendências e boas práticas. Além disso, comunidades online, fóruns e cursos oferecem um ambiente de aprendizado<br> contínuo e colaborativo para quem busca excelência em arquitetura de projetos.</p>
+        <img src="https://a-static.mlcdn.com.br/1500x1500/livro-arquitetura-limpa/magazineluiza/227777800/0d31b00d4c7317592311b761406c17b9.jpg" alt="Livro arquitetura limpa">
+        <p>Para se aprofundar, há referências como Clean Architecture (Robert C. Martin) e Domain-Driven Design (Eric Evans). Blogs técnicos de empresas como ThoughtWorks e Martin Fowler também são ótimas fontes.</p>
+        <h2>Boas práticas</h2>
+        <p>Uma arquitetura eficiente precisa de governança, documentação clara e automação de testes. Integrar práticas de DevOps e segurança desde o início, como o modelo Zero Trust, é essencial para mitigar riscos.</p>
     </aside>
 
     <footer>
         <p>Desenvolvido por Gigio Moura Melo</p>
     </footer>
 
+    <a href="#top" class="back-to-top" title="Voltar ao topo">&#8679;</a>
 </body>
 </html>
-
